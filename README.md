@@ -234,6 +234,7 @@ I'll update these numbers as I make progress.
 | [0020-valid-parentheses](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0076-minimum-window-substring](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0076-minimum-window-substring) |
+| [0091-decode-ways](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0091-decode-ways) |
 | [0290-word-pattern](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0290-word-pattern) |
 | [0389-find-the-difference](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0389-find-the-difference) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2259-remove-digit-from-number-to-maximize-result) |
@@ -249,6 +250,7 @@ I'll update these numbers as I make progress.
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0010-regular-expression-matching) |
+| [0091-decode-ways](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0091-decode-ways) |
 ## Recursion
 |  |
 | ------- |
