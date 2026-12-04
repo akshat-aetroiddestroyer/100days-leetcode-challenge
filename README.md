@@ -256,6 +256,7 @@ I'll update these numbers as I make progress.
 | [2315-count-asterisks](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2315-count-asterisks) |
 | [2325-decode-the-message](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2325-decode-the-message) |
 | [2399-check-distances-between-same-letters](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2399-check-distances-between-same-letters) |
+| [3884-first-matching-character-from-both-ends](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -296,6 +297,7 @@ I'll update these numbers as I make progress.
 | [0075-sort-colors](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0125-valid-palindrome) |
+| [3884-first-matching-character-from-both-ends](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3884-first-matching-character-from-both-ends) |
 ## Manacher
 |  |
 | ------- |
