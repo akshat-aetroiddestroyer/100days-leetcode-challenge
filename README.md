@@ -126,6 +126,7 @@ I'll update these numbers as I make progress.
 | [0084-largest-rectangle-in-histogram](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0088-merge-sorted-array) |
 | [0139-word-break](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0139-word-break) |
+| [0217-contains-duplicate](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0217-contains-duplicate) |
 | [0645-set-mismatch](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0645-set-mismatch) |
 | [1202-smallest-string-with-swaps](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1202-smallest-string-with-swaps) |
 | [1732-find-the-highest-altitude](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1732-find-the-highest-altitude) |
@@ -151,6 +152,7 @@ I'll update these numbers as I make progress.
 | [0017-letter-combinations-of-a-phone-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0076-minimum-window-substring](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0076-minimum-window-substring) |
 | [0139-word-break](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0139-word-break) |
+| [0217-contains-duplicate](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0217-contains-duplicate) |
 | [0290-word-pattern](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0290-word-pattern) |
 | [0389-find-the-difference](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0645-set-mismatch) |
@@ -179,6 +181,7 @@ I'll update these numbers as I make progress.
 | [0016-3sum-closest](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0016-3sum-closest) |
 | [0075-sort-colors](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0217-contains-duplicate) |
 | [0389-find-the-difference](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0645-set-mismatch) |
 | [1202-smallest-string-with-swaps](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1202-smallest-string-with-swaps) |
