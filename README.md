@@ -230,6 +230,7 @@ I'll update these numbers as I make progress.
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0035-search-insert-position) |
+| [0441-arranging-coins](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0441-arranging-coins) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -322,6 +323,7 @@ I'll update these numbers as I make progress.
 | [0012-integer-to-roman](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0029-divide-two-integers) |
+| [0441-arranging-coins](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0441-arranging-coins) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2169-count-operations-to-obtain-zero](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2169-count-operations-to-obtain-zero) |
 ## Prefix Sum
