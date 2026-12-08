@@ -132,6 +132,7 @@ I'll update these numbers as I make progress.
 | [0645-set-mismatch](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0645-set-mismatch) |
 | [1202-smallest-string-with-swaps](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1202-smallest-string-with-swaps) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1470-shuffle-the-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1512-number-of-good-pairs) |
 | [1672-richest-customer-wealth](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1672-richest-customer-wealth) |
