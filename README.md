@@ -125,6 +125,7 @@ I'll update these numbers as I make progress.
 | [0075-sort-colors](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0088-merge-sorted-array) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0136-single-number) |
 | [0139-word-break](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0139-word-break) |
 | [0164-maximum-gap](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0164-maximum-gap) |
@@ -291,6 +292,7 @@ I'll update these numbers as I make progress.
 | [0010-regular-expression-matching](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0010-regular-expression-matching) |
 | [0091-decode-ways](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0097-interleaving-string) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0139-word-break) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Recursion
