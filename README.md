@@ -134,6 +134,7 @@ I'll update these numbers as I make progress.
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1480-running-sum-of-1d-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1512-number-of-good-pairs) |
+| [1672-richest-customer-wealth](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1672-richest-customer-wealth) |
 | [1732-find-the-highest-altitude](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1732-find-the-highest-altitude) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -445,6 +446,7 @@ I'll update these numbers as I make progress.
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0059-spiral-matrix-ii) |
+| [1672-richest-customer-wealth](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1672-richest-customer-wealth) |
 ## Algorithm X
 |  |
 | ------- |
