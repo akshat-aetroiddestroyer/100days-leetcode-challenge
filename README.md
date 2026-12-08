@@ -129,6 +129,7 @@ I'll update these numbers as I make progress.
 | [0136-single-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0136-single-number) |
 | [0139-word-break](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0139-word-break) |
 | [0164-maximum-gap](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0164-maximum-gap) |
+| [0169-majority-element](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0645-set-mismatch) |
@@ -164,6 +165,7 @@ I'll update these numbers as I make progress.
 | [0017-letter-combinations-of-a-phone-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0076-minimum-window-substring](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0076-minimum-window-substring) |
 | [0139-word-break](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0139-word-break) |
+| [0169-majority-element](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0290-word-pattern) |
@@ -198,6 +200,7 @@ I'll update these numbers as I make progress.
 | [0075-sort-colors](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0088-merge-sorted-array) |
 | [0164-maximum-gap](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0164-maximum-gap) |
+| [0169-majority-element](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0389-find-the-difference) |
@@ -235,6 +238,7 @@ I'll update these numbers as I make progress.
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0169-majority-element) |
 | [1512-number-of-good-pairs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1512-number-of-good-pairs) |
 | [2206-divide-array-into-equal-pairs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2206-divide-array-into-equal-pairs) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
@@ -253,6 +257,7 @@ I'll update these numbers as I make progress.
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0004-median-of-two-sorted-arrays) |
 | [0023-merge-k-sorted-lists](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0023-merge-k-sorted-lists) |
+| [0169-majority-element](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0169-majority-element) |
 ## String
 |  |
 | ------- |
@@ -513,4 +518,8 @@ I'll update these numbers as I make progress.
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0164-maximum-gap) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
