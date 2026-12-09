@@ -132,6 +132,7 @@ I'll update these numbers as I make progress.
 | [0169-majority-element](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0349-intersection-of-two-arrays) |
 | [0645-set-mismatch](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0645-set-mismatch) |
 | [1202-smallest-string-with-swaps](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1202-smallest-string-with-swaps) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -170,6 +171,7 @@ I'll update these numbers as I make progress.
 | [0217-contains-duplicate](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0290-word-pattern) |
+| [0349-intersection-of-two-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0645-set-mismatch) |
 | [1202-smallest-string-with-swaps](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1202-smallest-string-with-swaps) |
@@ -205,6 +207,7 @@ I'll update these numbers as I make progress.
 | [0169-majority-element](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0645-set-mismatch) |
 | [1202-smallest-string-with-swaps](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1202-smallest-string-with-swaps) |
@@ -253,6 +256,7 @@ I'll update these numbers as I make progress.
 | [0004-median-of-two-sorted-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0035-search-insert-position) |
 | [0268-missing-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0349-intersection-of-two-arrays) |
 | [0441-arranging-coins](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0441-arranging-coins) |
 ## Divide and Conquer
 |  |
@@ -341,6 +345,7 @@ I'll update these numbers as I make progress.
 | [0075-sort-colors](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0125-valid-palindrome) |
+| [0349-intersection-of-two-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0349-intersection-of-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3884-first-matching-character-from-both-ends) |
 ## Manacher
 |  |
