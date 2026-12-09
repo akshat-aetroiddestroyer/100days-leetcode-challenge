@@ -134,6 +134,7 @@ I'll update these numbers as I make progress.
 | [0217-contains-duplicate](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0349-intersection-of-two-arrays) |
+| [0414-third-maximum-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0414-third-maximum-number) |
 | [0645-set-mismatch](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0645-set-mismatch) |
 | [0977-squares-of-a-sorted-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0977-squares-of-a-sorted-array) |
 | [1202-smallest-string-with-swaps](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1202-smallest-string-with-swaps) |
@@ -212,6 +213,7 @@ I'll update these numbers as I make progress.
 | [0268-missing-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0389-find-the-difference) |
+| [0414-third-maximum-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0414-third-maximum-number) |
 | [0645-set-mismatch](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0645-set-mismatch) |
 | [0977-squares-of-a-sorted-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0977-squares-of-a-sorted-array) |
 | [1202-smallest-string-with-swaps](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1202-smallest-string-with-swaps) |
