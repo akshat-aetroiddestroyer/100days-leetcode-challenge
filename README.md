@@ -318,6 +318,7 @@ I'll update these numbers as I make progress.
 | [2399-check-distances-between-same-letters](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2399-check-distances-between-same-letters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -365,6 +366,7 @@ I'll update these numbers as I make progress.
 | [0557-reverse-words-in-a-string-iii](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0977-squares-of-a-sorted-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0977-squares-of-a-sorted-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3983-subsequence-after-one-replacement) |
 ## Manacher
 |  |
 | ------- |
