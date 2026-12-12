@@ -239,6 +239,7 @@ I'll update these numbers as I make progress.
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0059-spiral-matrix-ii) |
+| [0415-add-strings](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0415-add-strings) |
 | [1929-concatenation-of-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2154-keep-multiplying-found-values-by-two) |
@@ -305,6 +306,7 @@ I'll update these numbers as I make progress.
 | [0344-reverse-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0389-find-the-difference) |
+| [0415-add-strings](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0415-add-strings) |
 | [0434-number-of-segments-in-a-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0434-number-of-segments-in-a-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0557-reverse-words-in-a-string-iii) |
 | [1108-defanging-an-ip-address](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1108-defanging-an-ip-address) |
@@ -390,6 +392,7 @@ I'll update these numbers as I make progress.
 | [0066-plus-one](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0066-plus-one) |
 | [0171-excel-sheet-column-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0171-excel-sheet-column-number) |
 | [0268-missing-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0268-missing-number) |
+| [0415-add-strings](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0415-add-strings) |
 | [0441-arranging-coins](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0441-arranging-coins) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1512-number-of-good-pairs) |
