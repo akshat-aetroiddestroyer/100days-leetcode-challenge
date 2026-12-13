@@ -319,6 +319,7 @@ I'll update these numbers as I make progress.
 | [1108-defanging-an-ip-address](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1108-defanging-an-ip-address) |
 | [1202-smallest-string-with-swaps](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1202-smallest-string-with-swaps) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
+| [1844-replace-all-digits-with-characters](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1844-replace-all-digits-with-characters) |
 | [1859-sorting-the-sentence](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1859-sorting-the-sentence) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
