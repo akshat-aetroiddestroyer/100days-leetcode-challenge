@@ -154,6 +154,7 @@ I'll update these numbers as I make progress.
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2057-smallest-index-with-equal-value](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2057-smallest-index-with-equal-value) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2078-two-furthest-houses-with-different-colors) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2206-divide-array-into-equal-pairs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2206-divide-array-into-equal-pairs) |
@@ -349,6 +350,7 @@ I'll update these numbers as I make progress.
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0139-word-break) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Recursion
 |  |
 | ------- |
@@ -519,6 +521,7 @@ I'll update these numbers as I make progress.
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0059-spiral-matrix-ii) |
 | [1672-richest-customer-wealth](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1672-richest-customer-wealth) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Algorithm X
 |  |
 | ------- |
