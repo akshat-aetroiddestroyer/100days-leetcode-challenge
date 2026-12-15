@@ -158,6 +158,7 @@ I'll update these numbers as I make progress.
 | [2057-smallest-index-with-equal-value](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2057-smallest-index-with-equal-value) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2097-valid-arrangement-of-pairs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2097-valid-arrangement-of-pairs) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2164-sort-even-and-odd-indices-independently) |
@@ -521,6 +522,7 @@ I'll update these numbers as I make progress.
 | [1202-smallest-string-with-swaps](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1992-find-all-groups-of-farmland) |
+| [2097-valid-arrangement-of-pairs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2097-valid-arrangement-of-pairs) |
 ## Binary Tree
 |  |
 | ------- |
@@ -571,6 +573,7 @@ I'll update these numbers as I make progress.
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2097-valid-arrangement-of-pairs) |
 ## Topological Sort
 |  |
 | ------- |
@@ -599,4 +602,16 @@ I'll update these numbers as I make progress.
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0387-first-unique-character-in-a-string) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
