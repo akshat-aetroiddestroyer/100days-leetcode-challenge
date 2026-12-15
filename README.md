@@ -183,6 +183,7 @@ I'll update these numbers as I make progress.
 | [0076-minimum-window-substring](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0076-minimum-window-substring) |
 | [0139-word-break](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0139-word-break) |
 | [0169-majority-element](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0169-majority-element) |
+| [0205-isomorphic-strings](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0268-missing-number) |
@@ -317,6 +318,7 @@ I'll update these numbers as I make progress.
 | [0125-valid-palindrome](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0125-valid-palindrome) |
 | [0139-word-break](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0139-word-break) |
 | [0171-excel-sheet-column-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0171-excel-sheet-column-number) |
+| [0205-isomorphic-strings](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0344-reverse-string) |
