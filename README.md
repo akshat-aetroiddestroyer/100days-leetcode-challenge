@@ -152,6 +152,7 @@ I'll update these numbers as I make progress.
 | [1816-truncate-sentence](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1816-truncate-sentence) |
 | [1929-concatenation-of-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1929-concatenation-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1992-find-all-groups-of-farmland) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2057-smallest-index-with-equal-value](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2057-smallest-index-with-equal-value) |
@@ -519,6 +520,7 @@ I'll update these numbers as I make progress.
 | [0111-minimum-depth-of-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0111-minimum-depth-of-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
 | ------- |
@@ -530,6 +532,7 @@ I'll update these numbers as I make progress.
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0059-spiral-matrix-ii) |
 | [1672-richest-customer-wealth](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1672-richest-customer-wealth) |
+| [1992-find-all-groups-of-farmland](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Algorithm X
 |  |
@@ -559,6 +562,7 @@ I'll update these numbers as I make progress.
 | [0111-minimum-depth-of-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0111-minimum-depth-of-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1992-find-all-groups-of-farmland) |
 ## Union-Find
 |  |
 | ------- |
