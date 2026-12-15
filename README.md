@@ -275,6 +275,7 @@ I'll update these numbers as I make progress.
 | [0169-majority-element](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0387-first-unique-character-in-a-string) |
 | [1512-number-of-good-pairs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1512-number-of-good-pairs) |
+| [1704-determine-if-string-halves-are-alike](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1704-determine-if-string-halves-are-alike) |
 | [2206-divide-array-into-equal-pairs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2206-divide-array-into-equal-pairs) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2287-rearrange-characters-to-make-target-string) |
@@ -329,6 +330,7 @@ I'll update these numbers as I make progress.
 | [1108-defanging-an-ip-address](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1108-defanging-an-ip-address) |
 | [1202-smallest-string-with-swaps](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1202-smallest-string-with-swaps) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
+| [1704-determine-if-string-halves-are-alike](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1704-determine-if-string-halves-are-alike) |
 | [1816-truncate-sentence](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1816-truncate-sentence) |
 | [1844-replace-all-digits-with-characters](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1844-replace-all-digits-with-characters) |
 | [1859-sorting-the-sentence](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1859-sorting-the-sentence) |
