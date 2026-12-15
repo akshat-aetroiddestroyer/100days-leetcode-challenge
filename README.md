@@ -210,6 +210,7 @@ I'll update these numbers as I make progress.
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0011-container-with-most-water) |
+| [1903-largest-odd-number-in-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1903-largest-odd-number-in-string) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -334,6 +335,7 @@ I'll update these numbers as I make progress.
 | [1816-truncate-sentence](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1816-truncate-sentence) |
 | [1844-replace-all-digits-with-characters](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1844-replace-all-digits-with-characters) |
 | [1859-sorting-the-sentence](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1859-sorting-the-sentence) |
+| [1903-largest-odd-number-in-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1903-largest-odd-number-in-string) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -419,6 +421,7 @@ I'll update these numbers as I make progress.
 | [0441-arranging-coins](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0441-arranging-coins) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1512-number-of-good-pairs) |
+| [1903-largest-odd-number-in-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1903-largest-odd-number-in-string) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2169-count-operations-to-obtain-zero](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2169-count-operations-to-obtain-zero) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
