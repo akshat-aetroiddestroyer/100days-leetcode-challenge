@@ -642,4 +642,8 @@ I'll update these numbers as I make progress.
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2097-valid-arrangement-of-pairs) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
