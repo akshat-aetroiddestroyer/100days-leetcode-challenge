@@ -176,6 +176,7 @@ I'll update these numbers as I make progress.
 | [2404-most-frequent-even-element](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2404-most-frequent-even-element) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -522,6 +523,7 @@ I'll update these numbers as I make progress.
 |  |
 | ------- |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2259-remove-digit-from-number-to-maximize-result) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Monotonic Stack
 |  |
 | ------- |
