@@ -175,6 +175,7 @@ I'll update these numbers as I make progress.
 | [2301-match-substring-after-replacement](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2301-match-substring-after-replacement) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [2363-merge-similar-items](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2363-merge-similar-items) |
 | [2399-check-distances-between-same-letters](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2399-check-distances-between-same-letters) |
 | [2404-most-frequent-even-element](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2404-most-frequent-even-element) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -218,6 +219,7 @@ I'll update these numbers as I make progress.
 | [2325-decode-the-message](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2325-decode-the-message) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [2363-merge-similar-items](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2363-merge-similar-items) |
 | [2399-check-distances-between-same-letters](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2399-check-distances-between-same-letters) |
 | [2404-most-frequent-even-element](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2404-most-frequent-even-element) |
 ## Greedy
@@ -256,6 +258,7 @@ I'll update these numbers as I make progress.
 | [2154-keep-multiplying-found-values-by-two](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [2363-merge-similar-items](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2363-merge-similar-items) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Heap (Priority Queue)
 |  |
@@ -660,4 +663,8 @@ I'll update these numbers as I make progress.
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Ordered Set
+|  |
+| ------- |
+| [2363-merge-similar-items](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2363-merge-similar-items) |
 <!---LeetCode Topics End-->
