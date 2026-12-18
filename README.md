@@ -168,6 +168,7 @@ I'll update these numbers as I make progress.
 | [2164-sort-even-and-odd-indices-independently](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2206-divide-array-into-equal-pairs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2206-divide-array-into-equal-pairs) |
 | [2210-count-hills-and-valleys-in-an-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2210-count-hills-and-valleys-in-an-array) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2256-minimum-average-difference](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2256-minimum-average-difference) |
 | [2293-min-max-game](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2293-min-max-game) |
 | [2295-replace-elements-in-an-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2295-replace-elements-in-an-array) |
@@ -209,6 +210,7 @@ I'll update these numbers as I make progress.
 | [1748-sum-of-unique-elements](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1748-sum-of-unique-elements) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2206-divide-array-into-equal-pairs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2206-divide-array-into-equal-pairs) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2295-replace-elements-in-an-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2295-replace-elements-in-an-array) |
