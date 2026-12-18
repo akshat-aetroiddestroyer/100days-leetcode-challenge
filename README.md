@@ -175,6 +175,7 @@ I'll update these numbers as I make progress.
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2399-check-distances-between-same-letters](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2399-check-distances-between-same-letters) |
 | [2404-most-frequent-even-element](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2404-most-frequent-even-element) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
@@ -383,6 +384,7 @@ I'll update these numbers as I make progress.
 | [0152-maximum-product-subarray](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0152-maximum-product-subarray) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Recursion
 |  |
@@ -451,6 +453,7 @@ I'll update these numbers as I make progress.
 | [1480-running-sum-of-1d-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1732-find-the-highest-altitude) |
 | [2256-minimum-average-difference](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2256-minimum-average-difference) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Counting Sort
 |  |
 | ------- |
@@ -648,4 +651,8 @@ I'll update these numbers as I make progress.
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0175-combine-two-tables) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
