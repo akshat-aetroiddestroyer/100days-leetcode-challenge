@@ -371,6 +371,7 @@ I'll update these numbers as I make progress.
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2114-maximum-number-of-words-found-in-sentences) |
