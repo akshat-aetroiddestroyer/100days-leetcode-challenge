@@ -193,6 +193,7 @@ I'll update these numbers as I make progress.
 | [0017-letter-combinations-of-a-phone-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0076-minimum-window-substring](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0076-minimum-window-substring) |
 | [0139-word-break](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0139-word-break) |
+| [0141-linked-list-cycle](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0217-contains-duplicate) |
@@ -440,6 +441,7 @@ I'll update these numbers as I make progress.
 | [0075-sort-colors](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0125-valid-palindrome) |
+| [0141-linked-list-cycle](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0141-linked-list-cycle) |
 | [0344-reverse-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0349-intersection-of-two-arrays) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -512,6 +514,7 @@ I'll update these numbers as I make progress.
 | [0024-swap-nodes-in-pairs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0025-reverse-nodes-in-k-group) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0141-linked-list-cycle](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0141-linked-list-cycle) |
 ## Stack
 |  |
 | ------- |
@@ -684,4 +687,8 @@ I'll update these numbers as I make progress.
 |  |
 | ------- |
 | [2363-merge-similar-items](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2363-merge-similar-items) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
