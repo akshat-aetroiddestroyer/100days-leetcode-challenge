@@ -280,6 +280,7 @@ I'll update these numbers as I make progress.
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2169-count-operations-to-obtain-zero](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2169-count-operations-to-obtain-zero) |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2293-min-max-game](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2293-min-max-game) |
 | [2295-replace-elements-in-an-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2295-replace-elements-in-an-array) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
@@ -379,6 +380,7 @@ I'll update these numbers as I make progress.
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2129-capitalize-the-title](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2129-capitalize-the-title) |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2264-largest-3-same-digit-number-in-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2264-largest-3-same-digit-number-in-string) |
 | [2278-percentage-of-letter-in-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2278-percentage-of-letter-in-string) |
