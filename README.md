@@ -137,6 +137,7 @@ I'll update these numbers as I make progress.
 | [0217-contains-duplicate](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0349-intersection-of-two-arrays) |
+| [0399-evaluate-division](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0399-evaluate-division) |
 | [0414-third-maximum-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0645-set-mismatch](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0645-set-mismatch) |
@@ -359,6 +360,7 @@ I'll update these numbers as I make progress.
 | [0383-ransom-note](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0389-find-the-difference) |
+| [0399-evaluate-division](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0399-evaluate-division) |
 | [0415-add-strings](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0415-add-strings) |
 | [0434-number-of-segments-in-a-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0434-number-of-segments-in-a-string) |
 | [0520-detect-capital](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0520-detect-capital) |
@@ -582,6 +584,7 @@ I'll update these numbers as I make progress.
 | [0100-same-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0100-same-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0144-binary-tree-preorder-traversal) |
+| [0399-evaluate-division](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0399-evaluate-division) |
 | [1202-smallest-string-with-swaps](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1992-find-all-groups-of-farmland) |
@@ -626,16 +629,19 @@ I'll update these numbers as I make progress.
 | ------- |
 | [0100-same-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0100-same-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0399-evaluate-division](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0399-evaluate-division) |
 | [1202-smallest-string-with-swaps](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1992-find-all-groups-of-farmland) |
 ## Union-Find
 |  |
 | ------- |
+| [0399-evaluate-division](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0399-evaluate-division) |
 | [1202-smallest-string-with-swaps](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1202-smallest-string-with-swaps) |
 ## Graph Theory
 |  |
 | ------- |
+| [0399-evaluate-division](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0399-evaluate-division) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2097-valid-arrangement-of-pairs) |
 ## Topological Sort
@@ -697,4 +703,16 @@ I'll update these numbers as I make progress.
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0141-linked-list-cycle) |
+## Shortest Path
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0399-evaluate-division) |
+## Bellman–Ford Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0399-evaluate-division) |
+## Floyd–Warshall Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0399-evaluate-division) |
 <!---LeetCode Topics End-->
