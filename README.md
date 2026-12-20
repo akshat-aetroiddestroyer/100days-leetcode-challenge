@@ -422,6 +422,7 @@ I'll update these numbers as I make progress.
 | [0021-merge-two-sorted-lists](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0025-reverse-nodes-in-k-group) |
+| [0050-powx-n](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0050-powx-n) |
 ## Sliding Window
 |  |
 | ------- |
@@ -467,6 +468,7 @@ I'll update these numbers as I make progress.
 | [0012-integer-to-roman](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0029-divide-two-integers) |
+| [0050-powx-n](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0066-plus-one) |
 | [0171-excel-sheet-column-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0171-excel-sheet-column-number) |
 | [0268-missing-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0268-missing-number) |
