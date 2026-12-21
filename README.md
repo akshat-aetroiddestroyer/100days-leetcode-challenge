@@ -382,6 +382,7 @@ I'll update these numbers as I make progress.
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -411,6 +412,7 @@ I'll update these numbers as I make progress.
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0152-maximum-product-subarray) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
