@@ -145,6 +145,7 @@ I'll update these numbers as I make progress.
 | [0599-minimum-index-sum-of-two-lists](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0645-set-mismatch](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0645-set-mismatch) |
 | [0804-unique-morse-code-words](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0804-unique-morse-code-words) |
+| [0806-number-of-lines-to-write-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0806-number-of-lines-to-write-string) |
 | [0819-most-common-word](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0819-most-common-word) |
 | [0977-squares-of-a-sorted-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0977-squares-of-a-sorted-array) |
 | [1202-smallest-string-with-swaps](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1202-smallest-string-with-swaps) |
@@ -378,6 +379,7 @@ I'll update these numbers as I make progress.
 | [0599-minimum-index-sum-of-two-lists](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0709-to-lower-case](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0709-to-lower-case) |
 | [0804-unique-morse-code-words](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0804-unique-morse-code-words) |
+| [0806-number-of-lines-to-write-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0806-number-of-lines-to-write-string) |
 | [0819-most-common-word](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0819-most-common-word) |
 | [1108-defanging-an-ip-address](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1108-defanging-an-ip-address) |
 | [1202-smallest-string-with-swaps](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1202-smallest-string-with-swaps) |
