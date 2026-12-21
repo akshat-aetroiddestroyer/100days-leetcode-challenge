@@ -123,6 +123,7 @@ I'll update these numbers as I make progress.
 | [0035-search-insert-position](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0035-search-insert-position) |
 | [0046-permutations](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0047-permutations-ii) |
+| [0049-group-anagrams](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0049-group-anagrams) |
 | [0059-spiral-matrix-ii](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0059-spiral-matrix-ii) |
 | [0066-plus-one](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0075-sort-colors) |
@@ -193,6 +194,7 @@ I'll update these numbers as I make progress.
 | [0012-integer-to-roman](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0049-group-anagrams](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0076-minimum-window-substring) |
 | [0139-word-break](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0141-linked-list-cycle) |
@@ -248,6 +250,7 @@ I'll update these numbers as I make progress.
 | [0015-3sum](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0016-3sum-closest) |
 | [0047-permutations-ii](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0047-permutations-ii) |
+| [0049-group-anagrams](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0088-merge-sorted-array) |
 | [0164-maximum-gap](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0164-maximum-gap) |
@@ -346,6 +349,7 @@ I'll update these numbers as I make progress.
 | [0017-letter-combinations-of-a-phone-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0049-group-anagrams](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0058-length-of-last-word) |
 | [0076-minimum-window-substring](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0076-minimum-window-substring) |
 | [0091-decode-ways](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0091-decode-ways) |
