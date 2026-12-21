@@ -424,6 +424,7 @@ I'll update these numbers as I make progress.
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0010-regular-expression-matching) |
+| [0062-unique-paths](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0062-unique-paths) |
 | [0091-decode-ways](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0097-interleaving-string) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -490,6 +491,7 @@ I'll update these numbers as I make progress.
 | [0029-divide-two-integers](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0050-powx-n) |
+| [0062-unique-paths](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0066-plus-one) |
 | [0171-excel-sheet-column-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0171-excel-sheet-column-number) |
 | [0268-missing-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0268-missing-number) |
@@ -746,4 +748,8 @@ I'll update these numbers as I make progress.
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0399-evaluate-division) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
