@@ -267,6 +267,7 @@ I'll update these numbers as I make progress.
 | [0049-group-anagrams](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0088-merge-sorted-array) |
+| [0148-sort-list](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0148-sort-list) |
 | [0164-maximum-gap](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0217-contains-duplicate) |
@@ -352,6 +353,7 @@ I'll update these numbers as I make progress.
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0004-median-of-two-sorted-arrays) |
 | [0023-merge-k-sorted-lists](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0190-reverse-bits) |
 ## String
@@ -485,6 +487,7 @@ I'll update these numbers as I make progress.
 | [0088-merge-sorted-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0141-linked-list-cycle) |
+| [0148-sort-list](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0148-sort-list) |
 | [0234-palindrome-linked-list](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0349-intersection-of-two-arrays) |
@@ -567,6 +570,7 @@ I'll update these numbers as I make progress.
 | [0025-reverse-nodes-in-k-group](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0025-reverse-nodes-in-k-group) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0141-linked-list-cycle) |
+| [0148-sort-list](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0148-sort-list) |
 | [0234-palindrome-linked-list](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0234-palindrome-linked-list) |
 ## Stack
 |  |
@@ -588,6 +592,7 @@ I'll update these numbers as I make progress.
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0148-sort-list) |
 ## Tournament Sort
 |  |
 | ------- |
