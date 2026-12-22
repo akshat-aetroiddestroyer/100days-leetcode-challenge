@@ -152,6 +152,7 @@ I'll update these numbers as I make progress.
 | [0977-squares-of-a-sorted-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0977-squares-of-a-sorted-array) |
 | [0996-number-of-squareful-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0996-number-of-squareful-arrays) |
 | [1202-smallest-string-with-swaps](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1202-smallest-string-with-swaps) |
+| [1207-unique-number-of-occurrences](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1207-unique-number-of-occurrences) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1470-shuffle-the-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1470-shuffle-the-array) |
@@ -224,6 +225,7 @@ I'll update these numbers as I make progress.
 | [0819-most-common-word](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0819-most-common-word) |
 | [0996-number-of-squareful-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0996-number-of-squareful-arrays) |
 | [1202-smallest-string-with-swaps](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1202-smallest-string-with-swaps) |
+| [1207-unique-number-of-occurrences](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1207-unique-number-of-occurrences) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1512-number-of-good-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1748-sum-of-unique-elements) |
