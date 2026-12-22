@@ -451,6 +451,7 @@ I'll update these numbers as I make progress.
 | [0025-reverse-nodes-in-k-group](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0025-reverse-nodes-in-k-group) |
 | [0050-powx-n](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0231-power-of-two) |
+| [0234-palindrome-linked-list](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0234-palindrome-linked-list) |
 ## Sliding Window
 |  |
 | ------- |
@@ -477,6 +478,7 @@ I'll update these numbers as I make progress.
 | [0088-merge-sorted-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0141-linked-list-cycle) |
+| [0234-palindrome-linked-list](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0349-intersection-of-two-arrays) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -556,6 +558,7 @@ I'll update these numbers as I make progress.
 | [0025-reverse-nodes-in-k-group](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0025-reverse-nodes-in-k-group) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0141-linked-list-cycle) |
+| [0234-palindrome-linked-list](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0234-palindrome-linked-list) |
 ## Stack
 |  |
 | ------- |
@@ -565,6 +568,7 @@ I'll update these numbers as I make progress.
 | [0144-binary-tree-preorder-traversal](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0145-binary-tree-postorder-traversal) |
 | [0232-implement-queue-using-stacks](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0232-implement-queue-using-stacks) |
+| [0234-palindrome-linked-list](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0234-palindrome-linked-list) |
 | [2104-sum-of-subarray-ranges](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
