@@ -388,6 +388,7 @@ I'll update these numbers as I make progress.
 | [0557-reverse-words-in-a-string-iii](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0709-to-lower-case](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0709-to-lower-case) |
+| [0796-rotate-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0796-rotate-string) |
 | [0804-unique-morse-code-words](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0804-unique-morse-code-words) |
 | [0806-number-of-lines-to-write-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0806-number-of-lines-to-write-string) |
 | [0819-most-common-word](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0819-most-common-word) |
@@ -587,6 +588,7 @@ I'll update these numbers as I make progress.
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0796-rotate-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0796-rotate-string) |
 | [2301-match-substring-after-replacement](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2301-match-substring-after-replacement) |
 ## Z Algorithm
 |  |
