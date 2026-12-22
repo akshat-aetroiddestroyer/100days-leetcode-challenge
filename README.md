@@ -310,6 +310,7 @@ I'll update these numbers as I make progress.
 | [0029-divide-two-integers](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0029-divide-two-integers) |
 | [0136-single-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0190-reverse-bits) |
+| [0231-power-of-two](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0645-set-mismatch) |
@@ -449,6 +450,7 @@ I'll update these numbers as I make progress.
 | [0024-swap-nodes-in-pairs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0025-reverse-nodes-in-k-group) |
 | [0050-powx-n](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0050-powx-n) |
+| [0231-power-of-two](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0231-power-of-two) |
 ## Sliding Window
 |  |
 | ------- |
@@ -500,6 +502,7 @@ I'll update these numbers as I make progress.
 | [0062-unique-paths](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0066-plus-one) |
 | [0171-excel-sheet-column-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0171-excel-sheet-column-number) |
+| [0231-power-of-two](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0268-missing-number) |
 | [0415-add-strings](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0415-add-strings) |
 | [0441-arranging-coins](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0441-arranging-coins) |
