@@ -564,6 +564,7 @@ I'll update these numbers as I make progress.
 | [0094-binary-tree-inorder-traversal](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0145-binary-tree-postorder-traversal) |
+| [0232-implement-queue-using-stacks](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0232-implement-queue-using-stacks) |
 | [2104-sum-of-subarray-ranges](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
@@ -716,6 +717,7 @@ I'll update these numbers as I make progress.
 ## Queue
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0232-implement-queue-using-stacks) |
 | [0387-first-unique-character-in-a-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0387-first-unique-character-in-a-string) |
 ## Eulerian Circuit
 |  |
@@ -768,4 +770,8 @@ I'll update these numbers as I make progress.
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0098-validate-binary-search-tree) |
+## Design
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
