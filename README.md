@@ -135,6 +135,7 @@ I'll update these numbers as I make progress.
 | [0152-maximum-product-subarray](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0152-maximum-product-subarray) |
 | [0164-maximum-gap](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0169-majority-element) |
+| [0209-minimum-size-subarray-sum](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0217-contains-duplicate) |
 | [0228-summary-ranges](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0228-summary-ranges) |
 | [0268-missing-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0268-missing-number) |
@@ -346,6 +347,7 @@ I'll update these numbers as I make progress.
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0035-search-insert-position) |
+| [0209-minimum-size-subarray-sum](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0349-intersection-of-two-arrays) |
 | [0441-arranging-coins](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0441-arranging-coins) |
@@ -469,6 +471,7 @@ I'll update these numbers as I make progress.
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0076-minimum-window-substring) |
+| [0209-minimum-size-subarray-sum](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0209-minimum-size-subarray-sum) |
 ## Trie
 |  |
 | ------- |
@@ -533,6 +536,7 @@ I'll update these numbers as I make progress.
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0209-minimum-size-subarray-sum) |
 | [1480-running-sum-of-1d-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1732-find-the-highest-altitude) |
 | [2256-minimum-average-difference](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2256-minimum-average-difference) |
