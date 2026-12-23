@@ -144,6 +144,7 @@ I'll update these numbers as I make progress.
 | [0414-third-maximum-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0500-keyboard-row](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0500-keyboard-row) |
+| [0594-longest-harmonious-subsequence](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0594-longest-harmonious-subsequence) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0645-set-mismatch](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0645-set-mismatch) |
 | [0804-unique-morse-code-words](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0804-unique-morse-code-words) |
@@ -220,6 +221,7 @@ I'll update these numbers as I make progress.
 | [0389-find-the-difference](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0389-find-the-difference) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0500-keyboard-row](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0500-keyboard-row) |
+| [0594-longest-harmonious-subsequence](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0594-longest-harmonious-subsequence) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0645-set-mismatch](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0645-set-mismatch) |
 | [0804-unique-morse-code-words](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0804-unique-morse-code-words) |
@@ -278,6 +280,7 @@ I'll update these numbers as I make progress.
 | [0349-intersection-of-two-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0414-third-maximum-number) |
+| [0594-longest-harmonious-subsequence](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0594-longest-harmonious-subsequence) |
 | [0645-set-mismatch](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0645-set-mismatch) |
 | [0977-squares-of-a-sorted-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0977-squares-of-a-sorted-array) |
 | [1202-smallest-string-with-swaps](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1202-smallest-string-with-swaps) |
@@ -330,6 +333,7 @@ I'll update these numbers as I make progress.
 | [0299-bulls-and-cows](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0299-bulls-and-cows) |
 | [0383-ransom-note](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0387-first-unique-character-in-a-string) |
+| [0594-longest-harmonious-subsequence](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0594-longest-harmonious-subsequence) |
 | [0819-most-common-word](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0819-most-common-word) |
 | [1512-number-of-good-pairs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1512-number-of-good-pairs) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1704-determine-if-string-halves-are-alike) |
@@ -472,6 +476,7 @@ I'll update these numbers as I make progress.
 | [0003-longest-substring-without-repeating-characters](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0209-minimum-size-subarray-sum) |
+| [0594-longest-harmonious-subsequence](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0594-longest-harmonious-subsequence) |
 ## Trie
 |  |
 | ------- |
