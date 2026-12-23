@@ -147,6 +147,7 @@ I'll update these numbers as I make progress.
 | [0594-longest-harmonious-subsequence](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0594-longest-harmonious-subsequence) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0645-set-mismatch](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0645-set-mismatch) |
+| [0674-longest-continuous-increasing-subsequence](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0804-unique-morse-code-words](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0804-unique-morse-code-words) |
 | [0806-number-of-lines-to-write-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0806-number-of-lines-to-write-string) |
 | [0819-most-common-word](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0819-most-common-word) |
