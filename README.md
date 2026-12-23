@@ -401,6 +401,7 @@ I'll update these numbers as I make progress.
 | [0520-detect-capital](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0520-detect-capital) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0599-minimum-index-sum-of-two-lists) |
+| [0606-construct-string-from-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0606-construct-string-from-binary-tree) |
 | [0709-to-lower-case](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0709-to-lower-case) |
 | [0796-rotate-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0796-rotate-string) |
 | [0804-unique-morse-code-words](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0804-unique-morse-code-words) |
@@ -650,6 +651,7 @@ I'll update these numbers as I make progress.
 | [0111-minimum-depth-of-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0145-binary-tree-postorder-traversal) |
+| [0606-construct-string-from-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0606-construct-string-from-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -660,6 +662,7 @@ I'll update these numbers as I make progress.
 | [0144-binary-tree-preorder-traversal](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0145-binary-tree-postorder-traversal) |
 | [0399-evaluate-division](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0399-evaluate-division) |
+| [0606-construct-string-from-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0606-construct-string-from-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1992-find-all-groups-of-farmland) |
@@ -673,6 +676,7 @@ I'll update these numbers as I make progress.
 | [0111-minimum-depth-of-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0145-binary-tree-postorder-traversal) |
+| [0606-construct-string-from-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0606-construct-string-from-binary-tree) |
 ## Matrix
 |  |
 | ------- |
