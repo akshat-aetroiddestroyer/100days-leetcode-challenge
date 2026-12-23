@@ -146,6 +146,7 @@ I'll update these numbers as I make progress.
 | [0500-keyboard-row](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0500-keyboard-row) |
 | [0594-longest-harmonious-subsequence](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0594-longest-harmonious-subsequence) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0599-minimum-index-sum-of-two-lists) |
+| [0605-can-place-flowers](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0605-can-place-flowers) |
 | [0645-set-mismatch](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0645-set-mismatch) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0804-unique-morse-code-words](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0804-unique-morse-code-words) |
@@ -254,6 +255,7 @@ I'll update these numbers as I make progress.
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0011-container-with-most-water) |
+| [0605-can-place-flowers](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0605-can-place-flowers) |
 | [1903-largest-odd-number-in-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1903-largest-odd-number-in-string) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2078-two-furthest-houses-with-different-colors) |
