@@ -534,6 +534,7 @@ I'll update these numbers as I make progress.
 | [0171-excel-sheet-column-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0171-excel-sheet-column-number) |
 | [0231-power-of-two](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0319-bulb-switcher) |
 | [0415-add-strings](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0415-add-strings) |
 | [0441-arranging-coins](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0441-arranging-coins) |
 | [0996-number-of-squareful-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0996-number-of-squareful-arrays) |
@@ -828,4 +829,8 @@ I'll update these numbers as I make progress.
 |  |
 | ------- |
 | [0996-number-of-squareful-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0996-number-of-squareful-arrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
