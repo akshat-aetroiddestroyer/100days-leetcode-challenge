@@ -155,6 +155,7 @@ I'll update these numbers as I make progress.
 | [0819-most-common-word](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0819-most-common-word) |
 | [0821-shortest-distance-to-a-character](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0821-shortest-distance-to-a-character) |
 | [0977-squares-of-a-sorted-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0977-squares-of-a-sorted-array) |
+| [0985-sum-of-even-numbers-after-queries](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0985-sum-of-even-numbers-after-queries) |
 | [0996-number-of-squareful-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0996-number-of-squareful-arrays) |
 | [1202-smallest-string-with-swaps](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1202-smallest-string-with-swaps) |
 | [1207-unique-number-of-occurrences](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1207-unique-number-of-occurrences) |
@@ -309,6 +310,7 @@ I'll update these numbers as I make progress.
 | [0043-multiply-strings](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0043-multiply-strings) |
 | [0059-spiral-matrix-ii](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0059-spiral-matrix-ii) |
 | [0415-add-strings](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0415-add-strings) |
+| [0985-sum-of-even-numbers-after-queries](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0985-sum-of-even-numbers-after-queries) |
 | [1929-concatenation-of-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2154-keep-multiplying-found-values-by-two) |
