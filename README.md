@@ -793,6 +793,7 @@ I'll update these numbers as I make progress.
 | [0182-duplicate-emails](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0182-duplicate-emails) |
 | [0197-rising-temperature](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0197-rising-temperature) |
 | [0595-big-countries](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0595-big-countries) |
+| [1757-recyclable-and-low-fat-products](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1757-recyclable-and-low-fat-products) |
 ## Li Chao Tree
 |  |
 | ------- |
