@@ -149,6 +149,7 @@ I'll update these numbers as I make progress.
 | [0605-can-place-flowers](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0605-can-place-flowers) |
 | [0645-set-mismatch](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0645-set-mismatch) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0674-longest-continuous-increasing-subsequence) |
+| [0789-escape-the-ghosts](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0789-escape-the-ghosts) |
 | [0804-unique-morse-code-words](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0804-unique-morse-code-words) |
 | [0806-number-of-lines-to-write-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0806-number-of-lines-to-write-string) |
 | [0819-most-common-word](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0819-most-common-word) |
@@ -537,6 +538,7 @@ I'll update these numbers as I make progress.
 | [0319-bulb-switcher](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0319-bulb-switcher) |
 | [0415-add-strings](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0415-add-strings) |
 | [0441-arranging-coins](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0441-arranging-coins) |
+| [0789-escape-the-ghosts](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0789-escape-the-ghosts) |
 | [0996-number-of-squareful-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0996-number-of-squareful-arrays) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1512-number-of-good-pairs) |
