@@ -154,6 +154,7 @@ I'll update these numbers as I make progress.
 | [0806-number-of-lines-to-write-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0806-number-of-lines-to-write-string) |
 | [0819-most-common-word](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0819-most-common-word) |
 | [0821-shortest-distance-to-a-character](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0821-shortest-distance-to-a-character) |
+| [0898-bitwise-ors-of-subarrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0898-bitwise-ors-of-subarrays) |
 | [0977-squares-of-a-sorted-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0977-squares-of-a-sorted-array) |
 | [0985-sum-of-even-numbers-after-queries](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0985-sum-of-even-numbers-after-queries) |
 | [0996-number-of-squareful-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0996-number-of-squareful-arrays) |
@@ -334,6 +335,7 @@ I'll update these numbers as I make progress.
 | [0268-missing-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0645-set-mismatch) |
+| [0898-bitwise-ors-of-subarrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0898-bitwise-ors-of-subarrays) |
 | [0996-number-of-squareful-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0996-number-of-squareful-arrays) |
 | [2206-divide-array-into-equal-pairs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2206-divide-array-into-equal-pairs) |
 ## Counting
@@ -466,6 +468,7 @@ I'll update these numbers as I make progress.
 | [0139-word-break](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0152-maximum-product-subarray) |
 | [0647-palindromic-substrings](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0647-palindromic-substrings) |
+| [0898-bitwise-ors-of-subarrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0898-bitwise-ors-of-subarrays) |
 | [0996-number-of-squareful-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0996-number-of-squareful-arrays) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
