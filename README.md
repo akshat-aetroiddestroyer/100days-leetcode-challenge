@@ -232,6 +232,7 @@ I'll update these numbers as I make progress.
 | [0645-set-mismatch](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0645-set-mismatch) |
 | [0804-unique-morse-code-words](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0804-unique-morse-code-words) |
 | [0819-most-common-word](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0819-most-common-word) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0996-number-of-squareful-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0996-number-of-squareful-arrays) |
 | [1202-smallest-string-with-swaps](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1202-smallest-string-with-swaps) |
 | [1207-unique-number-of-occurrences](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1207-unique-number-of-occurrences) |
@@ -291,6 +292,7 @@ I'll update these numbers as I make progress.
 | [0594-longest-harmonious-subsequence](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0594-longest-harmonious-subsequence) |
 | [0645-set-mismatch](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0645-set-mismatch) |
 | [0977-squares-of-a-sorted-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0977-squares-of-a-sorted-array) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1202-smallest-string-with-swaps) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1859-sorting-the-sentence](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1859-sorting-the-sentence) |
@@ -672,6 +674,7 @@ I'll update these numbers as I make progress.
 | [0606-construct-string-from-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0606-construct-string-from-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -685,6 +688,7 @@ I'll update these numbers as I make progress.
 | [0606-construct-string-from-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0606-construct-string-from-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1992-find-all-groups-of-farmland) |
@@ -701,6 +705,7 @@ I'll update these numbers as I make progress.
 | [0606-construct-string-from-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0606-construct-string-from-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Matrix
 |  |
 | ------- |
@@ -737,6 +742,7 @@ I'll update these numbers as I make progress.
 | [0399-evaluate-division](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0399-evaluate-division) |
 | [0617-merge-two-binary-trees](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1992-find-all-groups-of-farmland) |
