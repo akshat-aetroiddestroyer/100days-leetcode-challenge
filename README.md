@@ -200,6 +200,7 @@ I'll update these numbers as I make progress.
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Hash Table
 |  |
@@ -253,6 +254,7 @@ I'll update these numbers as I make progress.
 | [2399-check-distances-between-same-letters](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2399-check-distances-between-same-letters) |
 | [2404-most-frequent-even-element](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2404-most-frequent-even-element) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
@@ -299,6 +301,7 @@ I'll update these numbers as I make progress.
 | [2363-merge-similar-items](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2363-merge-similar-items) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3842-toggle-light-bulbs) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -320,6 +323,7 @@ I'll update these numbers as I make progress.
 | [2295-replace-elements-in-an-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2295-replace-elements-in-an-array) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3842-toggle-light-bulbs) |
 ## Bit Manipulation
 |  |
 | ------- |
