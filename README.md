@@ -370,6 +370,7 @@ I'll update these numbers as I make progress.
 | [0268-missing-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0349-intersection-of-two-arrays) |
 | [0441-arranging-coins](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0441-arranging-coins) |
+| [0754-reach-a-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0754-reach-a-number) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -552,6 +553,7 @@ I'll update these numbers as I make progress.
 | [0319-bulb-switcher](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0319-bulb-switcher) |
 | [0415-add-strings](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0415-add-strings) |
 | [0441-arranging-coins](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0441-arranging-coins) |
+| [0754-reach-a-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0754-reach-a-number) |
 | [0789-escape-the-ghosts](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0789-escape-the-ghosts) |
 | [0996-number-of-squareful-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0996-number-of-squareful-arrays) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1295-find-numbers-with-even-number-of-digits) |
