@@ -678,6 +678,7 @@ I'll update these numbers as I make progress.
 | [0111-minimum-depth-of-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0145-binary-tree-postorder-traversal) |
+| [0543-diameter-of-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0543-diameter-of-binary-tree) |
 | [0606-construct-string-from-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0606-construct-string-from-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0637-average-of-levels-in-binary-tree) |
@@ -692,6 +693,7 @@ I'll update these numbers as I make progress.
 | [0144-binary-tree-preorder-traversal](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0145-binary-tree-postorder-traversal) |
 | [0399-evaluate-division](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0399-evaluate-division) |
+| [0543-diameter-of-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0543-diameter-of-binary-tree) |
 | [0606-construct-string-from-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0606-construct-string-from-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0637-average-of-levels-in-binary-tree) |
@@ -709,6 +711,7 @@ I'll update these numbers as I make progress.
 | [0111-minimum-depth-of-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0145-binary-tree-postorder-traversal) |
+| [0543-diameter-of-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0543-diameter-of-binary-tree) |
 | [0606-construct-string-from-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0606-construct-string-from-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0637-average-of-levels-in-binary-tree) |
@@ -864,4 +867,8 @@ I'll update these numbers as I make progress.
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0319-bulb-switcher) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
