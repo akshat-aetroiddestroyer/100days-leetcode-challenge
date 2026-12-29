@@ -199,6 +199,7 @@ I'll update these numbers as I make progress.
 | [2399-check-distances-between-same-letters](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2399-check-distances-between-same-letters) |
 | [2404-most-frequent-even-element](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2404-most-frequent-even-element) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3842-toggle-light-bulbs) |
@@ -341,6 +342,7 @@ I'll update these numbers as I make progress.
 | [0898-bitwise-ors-of-subarrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0898-bitwise-ors-of-subarrays) |
 | [0996-number-of-squareful-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0996-number-of-squareful-arrays) |
 | [2206-divide-array-into-equal-pairs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2206-divide-array-into-equal-pairs) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Counting
 |  |
 | ------- |
@@ -480,6 +482,7 @@ I'll update these numbers as I make progress.
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2262-total-appeal-of-a-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2262-total-appeal-of-a-string) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Recursion
 |  |
@@ -767,10 +770,12 @@ I'll update these numbers as I make progress.
 | [0399-evaluate-division](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0399-evaluate-division) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2097-valid-arrangement-of-pairs) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Topological Sort
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -866,6 +871,7 @@ I'll update these numbers as I make progress.
 |  |
 | ------- |
 | [0996-number-of-squareful-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0996-number-of-squareful-arrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Brainteaser
 |  |
 | ------- |
