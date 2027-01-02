@@ -686,6 +686,7 @@ I'll update these numbers as I make progress.
 | [0098-validate-binary-search-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0100-same-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0129-sum-root-to-leaf-numbers](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0145-binary-tree-postorder-traversal) |
 | [0543-diameter-of-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0543-diameter-of-binary-tree) |
@@ -700,6 +701,7 @@ I'll update these numbers as I make progress.
 | [0098-validate-binary-search-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0100-same-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0129-sum-root-to-leaf-numbers](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0145-binary-tree-postorder-traversal) |
 | [0399-evaluate-division](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0399-evaluate-division) |
@@ -719,6 +721,7 @@ I'll update these numbers as I make progress.
 | [0098-validate-binary-search-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0100-same-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0129-sum-root-to-leaf-numbers](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0145-binary-tree-postorder-traversal) |
 | [0543-diameter-of-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0543-diameter-of-binary-tree) |
