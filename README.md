@@ -241,6 +241,7 @@ I'll update these numbers as I make progress.
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1512-number-of-good-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1748-sum-of-unique-elements) |
+| [1796-second-largest-digit-in-a-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1796-second-largest-digit-in-a-string) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
@@ -435,6 +436,7 @@ I'll update these numbers as I make progress.
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1704-determine-if-string-halves-are-alike) |
 | [1768-merge-strings-alternately](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1768-merge-strings-alternately) |
+| [1796-second-largest-digit-in-a-string](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1796-second-largest-digit-in-a-string) |
 | [1816-truncate-sentence](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1816-truncate-sentence) |
 | [1844-replace-all-digits-with-characters](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1844-replace-all-digits-with-characters) |
 | [1859-sorting-the-sentence](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/1859-sorting-the-sentence) |
