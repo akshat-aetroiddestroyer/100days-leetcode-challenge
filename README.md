@@ -374,6 +374,7 @@ I'll update these numbers as I make progress.
 | [0035-search-insert-position](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0035-search-insert-position) |
 | [0209-minimum-size-subarray-sum](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0349-intersection-of-two-arrays) |
 | [0441-arranging-coins](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0441-arranging-coins) |
 | [0754-reach-a-number](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0754-reach-a-number) |
@@ -892,4 +893,8 @@ I'll update these numbers as I make progress.
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0543-diameter-of-binary-tree) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/akshat-aetroiddestroyer/100days-leetcode-challenge/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
